@@ -1,0 +1,93 @@
+{
+  "last_node_id": 2,
+  "last_link_id": 1,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "LMStudioFlux2PromptGenerator",
+      "pos": [
+        100,
+        100
+      ],
+      "size": [
+        520,
+        520
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "enhanced_prompt",
+          "type": "STRING",
+          "links": [
+            1
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LMStudioFlux2PromptGenerator"
+      },
+      "widgets_values": [
+        "http://127.0.0.1:1234/v1/chat/completions",
+        "qwen3.5-35b-a3b-uncensored-hauhaucs-aggressive",
+        "A cinematic portrait of a person in a softly lit room.",
+        170,
+        "photoreal",
+        "",
+        "text, watermark, logo, extra fingers, deformed hands, low quality",
+        "fixed",
+        42,
+        0.3,
+        4096
+      ]
+    },
+    {
+      "id": 2,
+      "type": "ShowText|pysssss",
+      "pos": [
+        700,
+        100
+      ],
+      "size": [
+        520,
+        300
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "text",
+          "type": "STRING",
+          "link": 1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "ShowText|pysssss"
+      }
+    }
+  ],
+  "links": [
+    [
+      1,
+      1,
+      0,
+      2,
+      0,
+      "STRING"
+    ]
+  ],
+  "groups": [],
+  "config": {},
+  "extra": {},
+  "version": 0.4
+}

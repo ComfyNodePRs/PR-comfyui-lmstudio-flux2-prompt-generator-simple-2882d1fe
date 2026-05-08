@@ -1,0 +1,16 @@
+comfyui-lmstudio-flux2-prompt-generator-simple/
+  .gitignore
+  INSTALL.md
+  LICENSE
+  README.md
+  REPO_TREE.txt
+  __init__.py
+  requirements.txt
+  docs/
+    COMFYUI_USAGE.md
+    LM_STUDIO_SETUP.md
+  prompts/
+    example_base_prompt.txt
+  workflows/
+    LMStudio_Flux2_Image_Prompt_Generator.json
+    LMStudio_Flux2_Text_Prompt_Generator.json
